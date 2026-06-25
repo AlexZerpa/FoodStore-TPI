@@ -243,6 +243,7 @@ public class MenuUI {
                         }
 
                         pedidoService.registrarPedidoDefinitivo(provisional);
+                        System.out.println("\n" + provisional);
                         System.out.println("Pedido registrado con éxito. ID: " + provisional.getId());
                     }
                     case 3 -> { 
