@@ -6,8 +6,9 @@ Consiste en una aplicación de consola modularizada que simula la gestión CRUD 
 ---
 
 ## 🎥 Video Demostrativo y Entrega
-* 🔗 **Enlace al Video Explicativo (YouTube/Drive Público):** [PEGA AQUÍ TU LINK DEL VIDEO]
-* 📄 **Documentación Académica (Informe PDF):** [PEGA AQUÍ EL LINK A TU PDF O INDICA QUE ESTÁ EN LA RAÍZ]
+* 🔗 **Enlace al Video Explicativo (YouTube/Drive Público):** https://www.youtube.com/watch?v=tt9RXAgLCXs
+* 📄 **Documentación Académica (Informe PDF):** https://drive.google.com/file/d/1mhmKguXPbBbwWOxHCsMRVuiIVJ6M3seB/view?usp=sharing
+* 
 
 ---
 
